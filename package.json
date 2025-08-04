@@ -1,0 +1,24 @@
+{
+  "name": "taller-playwright-atenea",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mitcris/Taller-playwright-Atenea.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mitcris/Taller-playwright-Atenea/issues"
+  },
+  "homepage": "https://github.com/mitcris/Taller-playwright-Atenea#readme",
+  "description": "",
+  "devDependencies": {
+    "@faker-js/faker": "^9.9.0",
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0",
+    "prettier": "^3.6.2"
+  }
+}
